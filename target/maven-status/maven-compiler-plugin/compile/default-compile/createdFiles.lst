@@ -1,0 +1,15 @@
+genaricUtility\BaseClass.class
+genaricUtility\ListenersImplementation.class
+objectRepo\HomePage.class
+genaricUtility\DataProviderUtility.class
+genaricUtility\SeleniumUtility.class
+genaricUtility\ExcelUtility.class
+genaricUtility\JavaUtility.class
+objectRepo\LeadsPage.class
+genaricUtility\PropertiesUtility.class
+genaricUtility\IPathUtility.class
+objectRepo\LoginPage.class
+objectRepo\ContactsPage.class
+objectRepo\CreatingNewContactPage.class
+genaricUtility\RetryAnalyzerImplementation.class
+objectRepo\CreatingNewLeadPage.class
